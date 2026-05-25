@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1778663068 source:c:\users\mentor eash\desktop\bosser\schoolmanagementsystem\main.cpp
+	<iostream>
+	<fstream>
+	<vector>
+
